@@ -6,7 +6,7 @@
 
 </div>
 
-<p align="justify">Ph.D. student in Biomedical Engineering, passionate about computational biomedicine, scientific machine learning, and biomarker discovery. Experienced in designing foundation-guided, physics-informed latent diffusion architectures; high-throughput IHC cellular quantification (Roche); anatomy-aware self-supervised frameworks (VSI Lab); and machine learning-based neural biomarker predictive workflows (Telkes Lab). Demonstrated track record of leading clinical engineering initiatives and collaborating with the WHO; proficient in English, Turkish, Azerbaijani, and Persian.</p>
+<p align="justify">Ph.D. student in Biomedical Engineering, passionate about Computational Pathology, Generative AI, Biomarker Discovery, and Spatial Biology. Experienced in designing foundation-guided, physics-informed latent diffusion architectures; high-throughput IHC cellular quantification (Roche); anatomy-aware self-supervised frameworks (VSI Lab); and machine learning-based neural biomarker predictive workflows (Telkes Lab). Demonstrated track record of leading clinical engineering initiatives and collaborating with the WHO; proficient in English, Turkish, Azerbaijani, and Persian.</p>
 
 ## Education
 
@@ -54,6 +54,9 @@
 - [IEEE Access](https://ieeeaccess.ieee.org/), New York, NY, USA | 2025 – Present
 - [CaPTion @ MICCAI](https://caption-workshop.github.io/), Strasboug, France | 2026
 - [MIUA](https://www.ucd.ie/medicine/miua2026/), Dublin, Ireland | 2026
+
+**Grant Reviewer:** 
+- [University of Arizona Graduate College](https://grad.arizona.edu/), Tucson, AZ, USA | 2026 – Present
 
 ## Selected Awards
 **[Research Assistantship]:** Supported by the Telkes Lab, University of Arizona ($71,158) | 2025 - Present  
