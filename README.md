@@ -50,7 +50,8 @@
 </div>
 
 ## Selected Activities
-**Peer-Reviewer:** 
+** Peer Reviewer:** 
+- [MIDL](https://2027.midl.io/), Porto, Portugal | 2027
 - [IEEE Access](https://ieeeaccess.ieee.org/), New York, NY, USA | 2025 – Present
 - [CaPTion @ MICCAI](https://caption-workshop.github.io/), Strasboug, France | 2026
 - [MIUA](https://www.ucd.ie/medicine/miua2026/), Dublin, Ireland | 2026
