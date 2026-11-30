@@ -51,10 +51,7 @@
 
 ## Selected Activities
 **Peer Reviewer:** 
-- [MIDL](https://2027.midl.io/), Porto, Portugal | 2027
-- [IEEE Access](https://ieeeaccess.ieee.org/), New York, NY, USA | 2025 – Present
-- [CaPTion @ MICCAI](https://caption-workshop.github.io/), Strasboug, France | 2026
-- [MIUA](https://www.ucd.ie/medicine/miua2026/), Dublin, Ireland | 2026
+- [MIDL](https://2027.midl.io/) | [IEEE Access](https://ieeeaccess.ieee.org/) | [CaPTion @ MICCAI](https://caption-workshop.github.io/) | [MIUA](https://www.ucd.ie/medicine/miua2026/)
 
 **Grant Reviewer:** 
 - [University of Arizona Graduate College](https://grad.arizona.edu/), Tucson, AZ, USA | 2026 – Present
