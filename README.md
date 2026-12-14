@@ -37,10 +37,10 @@
 ## Selected Publications
 <div style="text-align: justify;">
 
-- **Saraei, M.**, et al. (2026). *MorphoStain: Physics-Guided Latent Diffusion and Morphological Distillation for Multiplex Stain Decomposition in Alzheimer's Neuropathology*. Under review in *IEEE J. Biomed. Health Inform.* <img src="https://img.shields.io/badge/Q1-2ea44f?style=flat-square" alt="Q1" height="16"/> 🔗 <a href="https://doi.org/10.64898/2026.11.15.26368147">DOI</a>
-- **Saraei, M.**, Lee, E.J., & Lalinia, M. (2025). *Deep Learning-Based Medical Object Detection: A Survey*. IEEE Access (EMBS), 13, 53019–53038. <img src="https://img.shields.io/badge/Q1-2ea44f?style=flat-square" alt="Q1" height="16"/> 🔗 <a href="https://doi.org/10.1109/ACCESS.2025.3553087">DOI</a>
-- **Saraei, M.**, & Liu, S. (2023). *Attention-Based Deep Learning Approaches in Brain Tumor Image Analysis: A Mini Review*. Front. Health Inform., 12, 164. 🔗 <a href="https://www.scopus.com/record/display.uri?eid=2-s2.0-85176209321&origin=inward&txGid=8840490b34d1154f722caf67f5223016">DOI</a> 
-- **Saraei, M.**, Rahmani, S., Rajebi, S., & Danishvar, S. (2023). *A Different Traditional Approach for Automatic Comparative Machine Learning in Multimodal COVID-19 Severity Recognition*. Int. J. Innov. Eng., 3(1), 1–12. 🔗 <a href="https://doi.org/10.59615/ijie.3.1.1">DOI</a>
+- **Saraei, M.**, et al. (2026). MorphoStain: Physics-Guided Latent Diffusion and Morphological Distillation for Multiplex Stain Decomposition in Alzheimer's Neuropathology. *IEEE J. Biomed. Health Inform.* (Under Review). [Preprint](https://doi.org/10.64898/2026.11.15.26368147)
+- **Saraei, M.**, Lee, E. J., & Lalinia, M. (2025). Deep Learning-Based Medical Object Detection: A Survey. *IEEE Access (EMBS)*, 13, 53019–53038. [DOI](https://doi.org/10.1109/ACCESS.2025.3553087)
+- **Saraei, M.**, & Liu, S. (2023). Attention-Based Deep Learning Approaches in Brain Tumor Image Analysis: A Mini Review. *Front. Health Inform.*, 12, 164. [Scopus](https://www.scopus.com/record/display.uri?eid=2-s2.0-85176209321&origin=inward&txGid=8840490b34d1154f722caf67f5223016)
+- **Saraei, M.**, Rahmani, S., Rajebi, S., & Danishvar, S. (2023). A Different Traditional Approach for Automatic Comparative Machine Learning in Multimodal COVID-19 Severity Recognition. *Int. J. Innov. Eng.*, 3(1), 1–12. [DOI](https://doi.org/10.59615/ijie.3.1.1)
 
 </div>
 
@@ -56,11 +56,4 @@
 
 ---
 © 2024-2026 **Reza** · All rights reserved!  
-📧 [mrsaraei@arizona.edu](mailto:mrsaraei@arizona.edu) &nbsp;|&nbsp; [mrsaraei@yahoo.com](mailto:mrsaraei@yahoo.com)
-      <br/>AttnDL-BrainTumor (2023)
-    </td>
-  </tr>
-</table>
-
-<img align="left" src="https://raw.githubusercontent.com/mrsaraei/mrsaraei/0b597040149cf332b9ae058b6bf004b61d74d1cd/figure/brain_intro.gif" alt="Neuroscience" width="140">
--->
+📧 [mrsaraei@arizona.edu](mailto:mrsaraei@arizona.edu)
