@@ -1,3 +1,4 @@
+<div align="justify">
 
 Ph.D. candidate in Biomedical Engineering focused on **Computational Biomedicine, Generative AI, Biomarker Discovery, and Spatial Biology**. My research spans foundation-guided, physics-informed latent diffusion models; high-throughput IHC cellular quantification (Roche); anatomy-aware self-supervised learning for medical imaging; and explainable ML workflows for neural biomarkers in neuromodulation. Previously led clinical engineering and multimodal clinical data initiatives for nearly a decade.
 
@@ -45,3 +46,5 @@ Implemented machine learning frameworks using feature extraction and ensemble me
 
 ---
 © 2024–2026 **Reza Saraei** · [mrsaraei@arizona.edu](mailto:mrsaraei@arizona.edu)
+
+</div>
