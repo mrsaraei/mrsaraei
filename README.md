@@ -1,10 +1,3 @@
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrsaraei/)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=IwY5S7kAAAAJ&hl=en)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrsaraei)
-
-</div>
 
 Ph.D. candidate in Biomedical Engineering focused on **Computational Biomedicine, Generative AI, Biomarker Discovery, and Spatial Biology**. My research spans foundation-guided, physics-informed latent diffusion models; high-throughput IHC cellular quantification (Roche); anatomy-aware self-supervised learning for medical imaging; and explainable ML workflows for neural biomarkers in neuromodulation. Previously led clinical engineering and multimodal clinical data initiatives for nearly a decade.
 
